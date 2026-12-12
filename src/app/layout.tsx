@@ -10,7 +10,7 @@ const bodoni = Bodoni_Moda({ subsets: ["latin"], variable: "--font-bodoni", disp
 const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken", display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "Leihbar", template: "%s – Leihbar" },
+  title: { default: "LeihDir", template: "%s – LeihDir" },
   description: "Leihen statt kaufen – Dinge am Campus anbieten, finden, anfragen.",
 };
 

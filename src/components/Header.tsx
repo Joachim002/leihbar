@@ -14,7 +14,7 @@ export default async function Header() {
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-3 sm:gap-4">
         <Link href="/" className="flex min-h-11 items-center gap-1.5 font-display text-xl sm:text-2xl">
           <TreePine size={20} strokeWidth={1.75} className="text-accent" aria-hidden="true" />
-          Leihbar
+          LeihDir
         </Link>
         <nav aria-label="Hauptnavigation" className="flex items-center gap-2 text-sm text-muted sm:gap-4 sm:text-base">
           <Link
