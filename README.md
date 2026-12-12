@@ -1,4 +1,4 @@
-# Leihbar — NDU Coding 2026
+# LeihDir — NDU Coding 2026
 
 Dein Startpunkt für den Kurs **„Programmieren mit AI“** (MSc Management by Innovation, NDU).
 Du musst **nichts installieren.** Alles läuft im Browser.
